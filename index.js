@@ -1,1 +1,4 @@
-console.log("hello stack");
+function greet(name) {
+    return `hola ${name}`;
+  }
+console.log(greet("stack"));
